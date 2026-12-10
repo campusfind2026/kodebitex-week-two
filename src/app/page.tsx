@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import Button from "@/app/components/Button";
-import Badge from "@/app/components/Badge";
-import Modal from "@/app/components/Modal";
-import Card from "@/app/components/Card";
+import Button from "./components/Button";
+import Badge from "./components/Badge";
+import Modal from "./components/Modal";
+import Card from "./components/Card";
 
 const features = [
   {
