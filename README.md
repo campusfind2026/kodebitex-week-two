@@ -50,6 +50,6 @@ To build a secure, accessible, and responsive onboarding experience with consist
 - Feature branch: `feat/form-validation`
 - Includes multi-step onboarding and Zod form validation.
 - Includes client-side and server-side validation.
-- Includes responsive design and accessibility support.
+- Includes responsive design and accessibility support.nn
 
 Developed as part of the KODEBITEX Internship – Week 2.
