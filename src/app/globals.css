@@ -24,3 +24,69 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+/* Onboarding page styling */
+main {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 48px 16px;
+  font-family: Arial, sans-serif;
+}
+
+main h1 {
+  color: #0f172a;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+main h2 {
+  color: #1e293b;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 24px 0 16px;
+}
+
+main p {
+  color: #475569;
+  margin-bottom: 16px;
+}
+
+main label {
+  display: block;
+  color: #334155;
+  font-weight: 600;
+  margin: 16px 0 8px;
+}
+
+main input,
+main select {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+main button {
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 12px 8px 12px 0;
+}
+
+main button:hover {
+  background: #1d4ed8;
+}
+
+main [role="alert"] {
+  color: #dc2626;
+  margin: 6px 0;
+}
